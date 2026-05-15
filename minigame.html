@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Metamorphous&display=swap" rel="stylesheet">
+    <title>My Website</title>
+</head>
+<header>
+    <h1>Minigame Page</h1>
+</header>
+
+<body>
+    <nav>
+        <details>
+            <summary>Menu</summary>
+            <ul>
+                <li><a id="Page" href="index.html">Home Page</a></li>
+                <li><a id="Page" href="about.html">About Page</a></li>
+                <li><a id="Page" href="game.html">Game Page</a></li>
+                <li><a id="Page" href="minigame.html">Minigame Page</a></li>
+            </ul>
+        </details>
+    </nav>
+    <br>
+    <br>
+    <div><strong>Press the Start Game button to begin the game!</strong></div>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <button id="startButton" onmouseover="moveButton()">Start Game</button>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <footer>
+        <p>&copy; 2023 Finale Site. All rights reserved.</p>
+    </footer>
+</body>
+<script>
+    function moveButton() {
+        var button = document.getElementById("startButton");
+        var width = window.innerWidth;
+        var height = window.innerHeight;
+        width = Math.random() * width;
+        height = Math.random() * height;
+        button.style.left = width + "px";
+        button.style.top = height + "px";
+    }
+</script>
+
+</html>
